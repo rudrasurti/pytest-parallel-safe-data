@@ -1,3 +1,5 @@
+[![tests](https://github.com/rudrasurti/pytest-parallel-safe-data/actions/workflows/tests.yml/badge.svg)](https://github.com/rudrasurti/pytest-parallel-safe-data/actions/workflows/tests.yml)
+
 # pytest-parallel-safe-data
 
 A small demo of one idea: tests that run in parallel should not share data. Each test here creates
